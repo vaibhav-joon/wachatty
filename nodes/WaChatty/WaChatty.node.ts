@@ -100,7 +100,7 @@ export class WaChatty implements INodeType {
         default: '',
         required: true,
         placeholder: '14155552671',
-        description: 'Recipient WhatsApp number in international format, digits only. Separate several recipients with |',
+        description: 'Recipient WhatsApp number in international format, digits only. Separate several recipients with |.',
       },
       {
         displayName: 'Message',
