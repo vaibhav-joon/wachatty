@@ -12,8 +12,8 @@
     {
       "parameters": {
         "operation": "sendText",
-        "sender": "+919876543210",
-        "number": "+14155552671",
+        "sender": "9117888936041608",
+        "number": "14155552671",
         "message": "Hello from n8n and WaChatty"
       },
       "id": "ceb80799-1d34-4a5d-8c91-a5361ab56a7e",

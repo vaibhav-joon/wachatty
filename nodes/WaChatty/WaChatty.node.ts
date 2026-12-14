@@ -90,8 +90,8 @@ export class WaChatty implements INodeType {
         type: 'string',
         default: '',
         required: true,
-        placeholder: '+919876543210',
-        description: 'WhatsApp sender number connected to WaChatty',
+        placeholder: '9117888936041608',
+        description: 'Device ID of the WhatsApp number connected in WaChatty (not the phone number)',
       },
       {
         displayName: 'Recipient',
@@ -99,8 +99,8 @@ export class WaChatty implements INodeType {
         type: 'string',
         default: '',
         required: true,
-        placeholder: '+14155552671',
-        description: 'Recipient WhatsApp number',
+        placeholder: '14155552671',
+        description: 'Recipient WhatsApp number in international format, digits only. Separate several recipients with |',
       },
       {
         displayName: 'Message',
